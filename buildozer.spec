@@ -45,18 +45,18 @@ version = 2.1
 #requirements = python3,kivy
 requirements = hostpython3==3.11.18,
     python3==3.11.18,
+    asyncgui==1.0.0,
+    asynckivy==0.12.2,
+    exceptiongroup==1.3.2,
     kivy==2.3.2,
     git+https://github.com/kivymd/KivyMD/@d2f77408999d0298cfbdf75c89d66649880d7492,
-    materialyoucolor==3.0.4,
     materialshapes==0.3,
-    exceptiongroup==1.2.1,
-    asyncgui==0.6.2,
-    asynckivy==0.6.3,
-    msal==1.33.0,
-    Office365-REST-Python-Client==3.3.0,
-    typing_extensions==4.16.0,
+    materialyoucolor==3.1.0,
+    msal==1.40.0,
+    Office365-REST-Python-Client==3.3.1,
+    Pillow==11.3.0,
     pytz==2026.3.post1,
-    Pillow==11.3.0
+    typing_extensions==4.16.0
 
 # (str) Custom source folders for requirements
 # Sets custom source for any requirements with recipes

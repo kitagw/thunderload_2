@@ -276,7 +276,8 @@ ThunderloadWidget:
 
             MDLabel:
                 adaptive_size: True
-                text: 'Thunderload 2.1 © 2026 Tomohisa Kitagawa'
+                halign: 'right'
+                text: 'Thunderload 2.2 (Build Date: {})\n© 2026 Tomohisa Kitagawa'.format(app.build_info.get('built_at', 'unknown'))
 
             MDIcon:
                 icon: 'lightning-bolt'

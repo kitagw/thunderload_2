@@ -5,6 +5,7 @@ import os
 import sys
 import threading
 import traceback
+from pathlib import Path
 
 from kivy.app import App
 from kivy.clock import Clock
@@ -731,3 +732,10 @@ class ThunderloadApp(MDApp):
         super(ThunderloadApp, self).__init__(**kwargs)
         self.title = 'Thunderload'
         self.theme_cls.theme_style = 'Dark'
+
+        # ビルド情報読み込み
+        try:
+            build_info_path = Path(__file__).resolve().parent / "build_info.json"
+            self.build_info = json.loads(build_info_path.read_text(encoding="utf-8"))
+        except Exception:
+            self.build_info = {}
